@@ -104,6 +104,10 @@ These skills enable complete workflows spanning research, analysis, modeling, an
 - **Deal Materials**: Draft CIMs, teasers, process letters, and pitch decks
 - **Portfolio to Presentation**: Screen opportunities, run diligence, build IC memos
 
+## Attribution
+
+This project is a derivative work of [anthropics/financial-services-plugins](https://github.com/anthropics/financial-services-plugins), copyright 2026 Anthropic, licensed under the Apache License 2.0. The S&P Global skills (tear-sheet, earnings-preview-beta, funding-digest) are copyright 2026 Kensho Technologies, LLC. The LSEG skills and commands are authored by LSEG. See [NOTICE](NOTICE) for full attribution details and a description of changes made.
+
 ## License
 
 [Apache License 2.0](LICENSE)

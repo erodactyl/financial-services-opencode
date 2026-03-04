@@ -1,0 +1,44 @@
+Financial Services for OpenCode
+Copyright 2026 Erik Davtyan
+
+This project is a derivative work based on:
+
+  anthropics/financial-services-plugins
+  https://github.com/anthropics/financial-services-plugins
+  Copyright 2026 Anthropic
+  Licensed under the Apache License, Version 2.0
+
+The following modifications were made to create this derivative work:
+
+  - Restructured from 7 separate Claude Cowork/Claude Code plugins into a
+    single OpenCode-compatible project layout (.opencode/ directory structure)
+  - Flattened skills from per-plugin directories into .opencode/skills/
+  - Flattened commands from per-plugin directories into .opencode/commands/
+  - Converted MCP server configuration from Claude's .mcp.json format to
+    OpenCode's opencode.json format (type "http" -> type "remote")
+  - Transformed command frontmatter: removed Claude-specific fields
+    (argument-hint, allowed-tools), added $ARGUMENTS placeholders
+  - Converted skill references in commands from Claude syntax
+    (Load the `X` skill, skill: "X") to OpenCode conventions
+  - Added YAML frontmatter with name/description fields to 28 skill files
+    that used a non-standard inline format
+  - Fixed 3 skill name fields to match their directory names per OpenCode
+    requirements
+  - Replaced CLAUDE.md with AGENTS.md containing OpenCode-specific project
+    documentation
+  - Updated file path references (CONNECTORS.md)
+
+The following components retain their original copyright and attribution:
+
+  S&P Global / Kensho Technologies skills (tear-sheet, earnings-preview-beta,
+  funding-digest):
+    Copyright 2026-present Kensho Technologies, LLC
+    Licensed under the Apache License, Version 2.0
+    Original source: https://github.com/anthropics/financial-services-plugins/tree/main/partner-built/spglobal
+
+  LSEG skills and commands (bond-futures-basis, bond-relative-value,
+  equity-research, fixed-income-portfolio, fx-carry-trade, macro-rates-monitor,
+  option-vol-analysis, swap-curve-strategy):
+    Author: LSEG
+    Licensed under the Apache License, Version 2.0
+    Original source: https://github.com/anthropics/financial-services-plugins/tree/main/partner-built/lseg
