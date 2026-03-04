@@ -1,5 +1,7 @@
 ---
 description: "Analyze unit economics (ARR cohorts, LTV/CAC, retention) — usage: [company name or path to data]"
+agent: private-equity
+subtask: true
 ---
 
 Use the `unit-economics` skill to analyze customer economics, ARR cohorts, net retention, and revenue quality.

@@ -1,5 +1,7 @@
 ---
 description: "Build a post-acquisition value creation plan — usage: [company name]"
+agent: private-equity
+subtask: true
 ---
 
 Use the `value-creation-plan` skill to structure a value creation roadmap with EBITDA bridge, 100-day plan, and KPI dashboard.

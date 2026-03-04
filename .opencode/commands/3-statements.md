@@ -1,5 +1,7 @@
 ---
 description: "Fill out a 3-statement financial model template — usage: [path to template file]"
+agent: financial-analysis
+subtask: true
 ---
 
 Use the `3-statements` skill to populate a 3-statement financial model (Income Statement, Balance Sheet, Cash Flow Statement).

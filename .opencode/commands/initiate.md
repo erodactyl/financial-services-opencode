@@ -1,5 +1,7 @@
 ---
 description: "Create an initiating coverage report — usage: [company ticker]"
+agent: equity-research
+subtask: true
 ---
 
 Use the `initiating-coverage` skill to begin the 5-task workflow to create an institutional-quality initiation report.

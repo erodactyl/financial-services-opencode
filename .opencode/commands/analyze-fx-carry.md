@@ -1,5 +1,7 @@
 ---
 description: "Evaluate FX carry trade opportunities with spot, forwards, vol surface, and historical context — usage: <currency pair e.g. USDJPY> [tenor e.g. 3M]"
+agent: lseg
+subtask: true
 ---
 
 # Analyze FX Carry Trade

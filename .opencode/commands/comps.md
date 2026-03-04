@@ -1,5 +1,7 @@
 ---
 description: "Build a comparable company analysis with trading multiples — usage: [company name or ticker]"
+agent: financial-analysis
+subtask: true
 ---
 
 # Comparable Company Analysis Command

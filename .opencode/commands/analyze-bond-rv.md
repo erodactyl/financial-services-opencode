@@ -1,5 +1,7 @@
 ---
 description: "Analyze a bond's relative value vs yield curves and credit spreads with scenario stress testing — usage: <ISIN, RIC, or CUSIP> [vs benchmark]"
+agent: lseg
+subtask: true
 ---
 
 # Analyze Bond Relative Value

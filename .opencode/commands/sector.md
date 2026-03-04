@@ -1,5 +1,7 @@
 ---
 description: "Create a sector overview report — usage: [sector or industry]"
+agent: equity-research
+subtask: true
 ---
 
 Use the `sector-overview` skill to create an industry landscape report covering market sizing, competitive dynamics, and investment implications.

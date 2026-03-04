@@ -1,5 +1,7 @@
 ---
 description: "Review a fixed income portfolio with pricing, reference data, cashflows, and scenario analysis — usage: <ISIN1,ISIN2,...> [scenario e.g. +100bp]"
+agent: lseg
+subtask: true
 ---
 
 # Review Fixed Income Portfolio

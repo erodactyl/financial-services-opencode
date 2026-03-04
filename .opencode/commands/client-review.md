@@ -1,5 +1,7 @@
 ---
 description: "Prep for a client review meeting — usage: [client name]"
+agent: wealth-management
+subtask: true
 ---
 
 Use the `client-review` skill to prepare a client meeting package with performance, allocation, and talking points.

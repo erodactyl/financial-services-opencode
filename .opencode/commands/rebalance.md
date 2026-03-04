@@ -1,5 +1,7 @@
 ---
 description: "Analyze drift and generate rebalancing trades — usage: [client name or account]"
+agent: wealth-management
+subtask: true
 ---
 
 Use the `portfolio-rebalance` skill to analyze allocation drift and recommend tax-aware rebalancing trades.

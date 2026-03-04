@@ -1,5 +1,7 @@
 ---
 description: "Generate a client performance report — usage: [client name] [period, e.g. Q4 2025]"
+agent: wealth-management
+subtask: true
 ---
 
 Use the `client-report` skill to generate a professional client-facing performance report.

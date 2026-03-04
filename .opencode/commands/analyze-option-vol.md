@@ -1,5 +1,7 @@
 ---
 description: "Analyze option volatility with vol surface, Greeks, and implied vs realized vol comparison — usage: <underlying e.g. .SPX or EURUSD> [strike] [expiry]"
+agent: lseg
+subtask: true
 ---
 
 # Analyze Option Volatility

@@ -64,5 +64,10 @@
   },
   "instructions": [
     "docs/connectors.md"
-  ]
+  ],
+  "permission": {
+    "skill": {
+      "*": "allow"
+    }
+  }
 }

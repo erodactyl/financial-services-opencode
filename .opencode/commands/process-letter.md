@@ -1,5 +1,7 @@
 ---
 description: "Draft a process letter or bid instructions — usage: [IOI or final bid]"
+agent: investment-banking
+subtask: true
 ---
 
 Use the `process-letter` skill to draft process correspondence.

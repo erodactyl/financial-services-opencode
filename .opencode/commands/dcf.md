@@ -1,5 +1,7 @@
 ---
 description: "Build a DCF valuation model with comps-informed terminal multiples — usage: [company name or ticker]"
+agent: financial-analysis
+subtask: true
 ---
 
 # DCF Valuation Command

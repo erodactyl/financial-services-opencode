@@ -1,5 +1,7 @@
 ---
 description: "Generate a due diligence checklist — usage: [company name]"
+agent: private-equity
+subtask: true
 ---
 
 Use the `dd-checklist` skill to generate a comprehensive, sector-tailored due diligence checklist with status tracking.

@@ -1,5 +1,7 @@
 ---
 description: "Create a one-page company strip profile using branded PPT template — usage: [company name or ticker]"
+agent: investment-banking
+subtask: true
 ---
 
 # One-Pager Strip Profile Command

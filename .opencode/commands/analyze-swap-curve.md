@@ -1,5 +1,7 @@
 ---
 description: "Analyze the swap curve with government and inflation overlays to identify curve trade opportunities — usage: <currency e.g. EUR> [index e.g. ESTR]"
+agent: lseg
+subtask: true
 ---
 
 # Analyze Swap Curve

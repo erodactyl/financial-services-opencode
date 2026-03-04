@@ -1,5 +1,7 @@
 ---
 description: "Create an investment proposal for a prospect — usage: [prospect name]"
+agent: wealth-management
+subtask: true
 ---
 
 Use the `investment-proposal` skill to create a personalized investment proposal for a prospective client.
