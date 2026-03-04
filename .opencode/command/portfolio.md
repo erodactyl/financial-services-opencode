@@ -1,7 +1,7 @@
 ---
-description: "Review portfolio company performance — usage: [company name or path to financial package]"
+name: 'portfolio'
 agent: private-equity
-subtask: true
+description: "Review portfolio company performance — usage: [company name or path to financial package]"
 ---
 
 Use the `portfolio-monitoring` skill to analyze a portfolio company's performance against plan — KPIs, variances, and red flags.

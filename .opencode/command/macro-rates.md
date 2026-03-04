@@ -1,7 +1,7 @@
 ---
-description: "Build a macro and rates dashboard with economic indicators, yield curves, inflation, and swap spreads — usage: <country e.g. US> [timeframe e.g. 5Y]"
+name: 'macro-rates'
 agent: lseg
-subtask: true
+description: "Build a macro and rates dashboard with economic indicators, yield curves, inflation, and swap spreads — usage: <country e.g. US> [timeframe e.g. 5Y]"
 ---
 
 # Macro & Rates Dashboard

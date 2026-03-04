@@ -1,7 +1,7 @@
 ---
-description: "Identify tax-loss harvesting opportunities — usage: [client name or account]"
+name: 'tlh'
 agent: wealth-management
-subtask: true
+description: "Identify tax-loss harvesting opportunities — usage: [client name or account]"
 ---
 
 Use the `tax-loss-harvesting` skill to scan taxable accounts for harvestable losses, suggest replacement securities, and manage wash sale windows.

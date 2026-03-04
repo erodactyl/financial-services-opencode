@@ -1,7 +1,7 @@
 ---
-description: "View or update the catalyst calendar — usage: [timeframe, e.g. 'next 2 weeks']"
+name: 'catalysts'
 agent: equity-research
-subtask: true
+description: "View or update the catalyst calendar — usage: [timeframe, e.g. 'next 2 weeks']"
 ---
 
 Use the `catalyst-calendar` skill to build or review upcoming catalysts across the coverage universe.

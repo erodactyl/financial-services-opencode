@@ -1,7 +1,7 @@
 ---
-description: "Source deals — discover companies and draft founder outreach — usage: [sector or criteria, e.g. 'industrial services in Texas $10-50M']"
+name: 'source'
 agent: private-equity
-subtask: true
+description: "Source deals — discover companies and draft founder outreach — usage: [sector or criteria, e.g. 'industrial services in Texas $10-50M']"
 ---
 
 Use the `deal-sourcing` skill to run the sourcing pipeline: discover target companies, check CRM for existing relationships, and draft personalized founder outreach emails.

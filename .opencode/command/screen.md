@@ -1,7 +1,7 @@
 ---
-description: "Run a stock screen or generate investment ideas — usage: [screen criteria, e.g. 'undervalued midcap tech']"
+name: 'screen'
 agent: equity-research
-subtask: true
+description: "Run a stock screen or generate investment ideas — usage: [screen criteria, e.g. 'undervalued midcap tech']"
 ---
 
 Use the `idea-generation` skill to run quantitative screens or thematic sweeps to surface new investment ideas.

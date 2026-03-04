@@ -1,7 +1,7 @@
 ---
-description: "Build a pre-earnings preview with scenarios — usage: [company ticker]"
+name: 'earnings-preview'
 agent: equity-research
-subtask: true
+description: "Build a pre-earnings preview with scenarios — usage: [company ticker]"
 ---
 
 Use the `earnings-preview` skill to build a pre-earnings analysis with consensus estimates, key metrics to watch, and bull/base/bear scenarios.

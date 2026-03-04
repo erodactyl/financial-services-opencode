@@ -1,7 +1,7 @@
 ---
-description: "Prep for a diligence meeting or expert call — usage: [company name] [meeting type]"
+name: 'dd-prep'
 agent: private-equity
-subtask: true
+description: "Prep for a diligence meeting or expert call — usage: [company name] [meeting type]"
 ---
 
 Use the `dd-meeting-prep` skill to generate targeted questions, benchmarks, and red flags to probe.

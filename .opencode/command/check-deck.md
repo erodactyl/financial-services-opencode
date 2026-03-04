@@ -1,7 +1,7 @@
 ---
-description: "QC a presentation deck for errors and consistency — usage: [path to .pptx file]"
+name: 'check-deck'
 agent: financial-analysis
-subtask: true
+description: "QC a presentation deck for errors and consistency — usage: [path to .pptx file]"
 ---
 
 Use the `check-deck` skill to review the specified presentation for formatting errors, data inconsistencies, and quality issues.

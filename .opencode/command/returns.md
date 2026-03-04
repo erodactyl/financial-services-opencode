@@ -1,7 +1,7 @@
 ---
-description: "Build IRR/MOIC sensitivity tables — usage: [company or deal parameters]"
+name: 'returns'
 agent: private-equity
-subtask: true
+description: "Build IRR/MOIC sensitivity tables — usage: [company or deal parameters]"
 ---
 
 Use the `returns-analysis` skill to model PE returns with sensitivity across entry multiple, leverage, exit multiple, and growth scenarios.

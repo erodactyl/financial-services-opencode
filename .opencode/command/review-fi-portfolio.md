@@ -1,7 +1,7 @@
 ---
-description: "Review a fixed income portfolio with pricing, reference data, cashflows, and scenario analysis — usage: <ISIN1,ISIN2,...> [scenario e.g. +100bp]"
+name: 'review-fi-portfolio'
 agent: lseg
-subtask: true
+description: "Review a fixed income portfolio with pricing, reference data, cashflows, and scenario analysis — usage: <ISIN1,ISIN2,...> [scenario e.g. +100bp]"
 ---
 
 # Review Fixed Income Portfolio

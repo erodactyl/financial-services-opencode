@@ -1,7 +1,7 @@
 ---
-description: "Create a pitch book or client presentation — usage: [topic or company]"
+name: 'pitch-deck'
 agent: investment-banking
-subtask: true
+description: "Create a pitch book or client presentation — usage: [topic or company]"
 ---
 
 Use the `pitch-deck` skill to create a professional pitch book or client presentation.

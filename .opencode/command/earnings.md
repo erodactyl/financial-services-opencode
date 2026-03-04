@@ -1,7 +1,7 @@
 ---
-description: "Analyze quarterly earnings and create an earnings update report — usage: [company name or ticker] [quarter, e.g. Q3 2024]"
+name: 'earnings'
 agent: equity-research
-subtask: true
+description: "Analyze quarterly earnings and create an earnings update report — usage: [company name or ticker] [quarter, e.g. Q3 2024]"
 ---
 
 # Earnings Analysis Command

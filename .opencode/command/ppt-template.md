@@ -1,7 +1,7 @@
 ---
-description: "Create a reusable PPT template skill from a PowerPoint template file — usage: [path to .pptx or .potx file]"
+name: 'ppt-template'
 agent: financial-analysis
-subtask: true
+description: "Create a reusable PPT template skill from a PowerPoint template file — usage: [path to .pptx or .potx file]"
 ---
 
 # PPT Template Creator Command

@@ -1,7 +1,7 @@
 ---
-description: "Build a comparable company analysis with trading multiples — usage: [company name or ticker]"
+name: 'comps'
 agent: financial-analysis
-subtask: true
+description: "Build a comparable company analysis with trading multiples — usage: [company name or ticker]"
 ---
 
 # Comparable Company Analysis Command

@@ -1,7 +1,7 @@
 ---
-description: "Generate a capital markets funding digest — usage: [sector, date range, or topic]"
+name: 'funding-digest'
 agent: spglobal
-subtask: true
+description: "Generate a capital markets funding digest — usage: [sector, date range, or topic]"
 ---
 
 Use the `funding-digest` skill to generate a capital markets activity summary covering recent equity offerings, debt issuance, and M&A transactions using S&P Global / Kensho Finance data.

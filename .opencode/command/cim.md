@@ -1,7 +1,7 @@
 ---
-description: "Draft a Confidential Information Memorandum — usage: [company name]"
+name: 'cim'
 agent: investment-banking
-subtask: true
+description: "Draft a Confidential Information Memorandum — usage: [company name]"
 ---
 
 Use the `cim-builder` skill to structure a CIM for the specified company.

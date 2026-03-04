@@ -1,7 +1,7 @@
 ---
-description: "Assemble a data pack for due diligence or deal process — usage: [company or deal name]"
+name: 'datapack'
 agent: investment-banking
-subtask: true
+description: "Assemble a data pack for due diligence or deal process — usage: [company or deal name]"
 ---
 
 Use the `datapack-builder` skill to assemble and organize a data pack for a deal process or due diligence exercise.

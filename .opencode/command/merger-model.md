@@ -1,7 +1,7 @@
 ---
-description: "Build an accretion/dilution merger model — usage: [acquirer] acquiring [target]"
+name: 'merger-model'
 agent: investment-banking
-subtask: true
+description: "Build an accretion/dilution merger model — usage: [acquirer] acquiring [target]"
 ---
 
 Use the `merger-model` skill to build a merger consequences analysis.

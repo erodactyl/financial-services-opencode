@@ -1,7 +1,7 @@
 ---
-description: "Draft an anonymous one-page teaser — usage: [company name]"
+name: 'teaser'
 agent: investment-banking
-subtask: true
+description: "Draft an anonymous one-page teaser — usage: [company name]"
 ---
 
 Use the `teaser` skill to create a blind teaser for the specified company.

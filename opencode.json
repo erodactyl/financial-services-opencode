@@ -4,62 +4,62 @@
     "daloopa": {
       "type": "remote",
       "url": "https://mcp.daloopa.com/server/mcp",
-      "enabled": true
+      "enabled": false
     },
     "morningstar": {
       "type": "remote",
       "url": "https://mcp.morningstar.com/mcp",
-      "enabled": true
+      "enabled": false
     },
     "sp-global": {
       "type": "remote",
       "url": "https://kfinance.kensho.com/integrations/mcp",
-      "enabled": true
+      "enabled": false
     },
     "factset": {
       "type": "remote",
       "url": "https://mcp.factset.com/mcp",
-      "enabled": true
+      "enabled": false
     },
     "moodys": {
       "type": "remote",
       "url": "https://api.moodys.com/genai-ready-data/m1/mcp",
-      "enabled": true
+      "enabled": false
     },
     "mtnewswire": {
       "type": "remote",
       "url": "https://vast-mcp.blueskyapi.com/mtnewswires",
-      "enabled": true
+      "enabled": false
     },
     "aiera": {
       "type": "remote",
       "url": "https://mcp-pub.aiera.com",
-      "enabled": true
+      "enabled": false
     },
     "lseg": {
       "type": "remote",
       "url": "https://api.analytics.lseg.com/lfa/mcp",
-      "enabled": true
+      "enabled": false
     },
     "lseg-cl": {
       "type": "remote",
       "url": "https://api.analytics.lseg.com/lfa/mcp/server-cl",
-      "enabled": true
+      "enabled": false
     },
     "pitchbook": {
       "type": "remote",
       "url": "https://premium.mcp.pitchbook.com/mcp",
-      "enabled": true
+      "enabled": false
     },
     "chronograph": {
       "type": "remote",
       "url": "https://ai.chronograph.pe/mcp",
-      "enabled": true
+      "enabled": false
     },
     "egnyte": {
       "type": "remote",
       "url": "https://mcp-server.egnyte.com/mcp",
-      "enabled": true
+      "enabled": false
     }
   },
   "instructions": [

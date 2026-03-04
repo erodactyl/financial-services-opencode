@@ -1,7 +1,7 @@
 ---
-description: "Update a financial model with new data — usage: [company ticker]"
+name: 'model-update'
 agent: equity-research
-subtask: true
+description: "Update a financial model with new data — usage: [company ticker]"
 ---
 
 Use the `model-update` skill to plug in new earnings, guidance, or revised assumptions.

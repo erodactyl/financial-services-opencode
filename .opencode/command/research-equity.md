@@ -1,7 +1,7 @@
 ---
-description: "Generate a comprehensive equity research snapshot with consensus estimates, fundamentals, and price performance — usage: <ticker e.g. AAPL> [period e.g. FY2024-FY2026]"
+name: 'research-equity'
 agent: lseg
-subtask: true
+description: "Generate a comprehensive equity research snapshot with consensus estimates, fundamentals, and price performance — usage: <ticker e.g. AAPL> [period e.g. FY2024-FY2026]"
 ---
 
 # Research Equity

@@ -1,4 +1,5 @@
 ---
+name: 'create-skill'
 description: "Create a new custom skill for this project — usage: [skill name and purpose]"
 ---
 

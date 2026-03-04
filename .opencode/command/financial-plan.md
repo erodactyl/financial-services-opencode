@@ -1,7 +1,7 @@
 ---
-description: "Build or update a financial plan — usage: [client name]"
+name: 'financial-plan'
 agent: wealth-management
-subtask: true
+description: "Build or update a financial plan — usage: [client name]"
 ---
 
 Use the `financial-plan` skill to create or update a comprehensive financial plan covering retirement, education, estate, and cash flow projections.

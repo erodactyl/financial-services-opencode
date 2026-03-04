@@ -1,7 +1,7 @@
 ---
-description: "Draft an investment committee memo — usage: [company name]"
+name: 'ic-memo'
 agent: private-equity
-subtask: true
+description: "Draft an investment committee memo — usage: [company name]"
 ---
 
 Use the `ic-memo` skill to draft a structured IC memo synthesizing due diligence findings, financial analysis, and deal terms.

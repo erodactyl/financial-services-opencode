@@ -1,7 +1,7 @@
 ---
-description: "Analyze the bond futures basis with CTD identification, implied repo rate, and basis trade assessment — usage: <bond future RIC e.g. FGBLc1>"
+name: 'analyze-bond-basis'
 agent: lseg
-subtask: true
+description: "Analyze the bond futures basis with CTD identification, implied repo rate, and basis trade assessment — usage: <bond future RIC e.g. FGBLc1>"
 ---
 
 # Analyze Bond Futures Basis
