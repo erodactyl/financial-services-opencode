@@ -1,6 +1,5 @@
 ---
 description: Equity research workflows — earnings analysis, earnings previews, initiating coverage, model updates, morning notes, catalyst tracking, investment idea screening, sector overviews, and thesis tracking. Use this agent for sell-side research, stock analysis, and investment idea generation.
-mode: subagent
 color: "#2E7D32"
 permission:
   skill:

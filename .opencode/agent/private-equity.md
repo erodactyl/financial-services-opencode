@@ -1,6 +1,5 @@
 ---
 description: Private equity deal lifecycle — deal sourcing, screening, due diligence, IC memos, LBO modeling, portfolio monitoring, returns analysis, unit economics, and value creation planning. Use this agent for PE fund workflows from origination through exit.
-mode: subagent
 color: "#4A148C"
 permission:
   skill:

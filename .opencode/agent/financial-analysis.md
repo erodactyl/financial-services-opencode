@@ -1,6 +1,5 @@
 ---
 description: Core financial analysis and valuation — DCF models, comparable company analysis, LBO models, three-statement models, competitive analysis, presentation QC, and model auditing. Use this agent for any fundamental valuation or financial modeling task.
-mode: subagent
 color: "#1565C0"
 permission:
   skill:
