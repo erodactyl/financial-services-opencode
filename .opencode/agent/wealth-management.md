@@ -1,6 +1,5 @@
 ---
 description: Wealth management client workflows — client meeting preparation, performance reporting, financial planning, investment proposals, portfolio rebalancing, and tax-loss harvesting. Use this agent for RIA, family office, and private wealth advisory tasks.
-color: "#00695C"
 permission:
   skill:
     "client-review": allow

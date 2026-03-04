@@ -19,20 +19,34 @@ All 7 domain agents, 53 skills, and 53 commands are available immediately. MCP d
 
 ## How It Works
 
-The project uses **domain subagents** that specialize in different areas of finance. You interact with them in three ways:
+The project provides **7 domain agents**, each specializing in a different area of finance. You interact with them in three ways:
 
-### 1. Slash Commands (fastest)
+### 1. TAB — Switch Between Domain Agents
 
-Every command auto-delegates to the right domain agent:
+Press **Tab** to cycle through the available agents. Each agent has a scoped set of skills and a focused system prompt for its domain:
+
+| Agent | Domain | Color |
+|-------|--------|-------|
+| `financial-analysis` | Core valuation & modeling | Blue |
+| `investment-banking` | M&A advisory & deal execution | Dark Blue |
+| `equity-research` | Sell-side research & ideas | Green |
+| `private-equity` | PE deal lifecycle | Purple |
+| `wealth-management` | Client advisory & portfolios | Teal |
+| `lseg` | Fixed income, FX & macro (LSEG data) | Orange |
+| `spglobal` | S&P Global / Kensho data | Red |
+
+### 2. Slash Commands (fastest for specific tasks)
+
+Every command routes to the right domain agent automatically:
 
 ```
-/dcf AAPL                      → @financial-analysis builds a DCF model
-/ic-memo Project Alpha          → @private-equity drafts an IC memo
-/analyze-bond-basis FGBLc1      → @lseg runs bond futures basis analysis
-/tear-sheet MSFT                → @spglobal generates a company tearsheet
+/dcf AAPL                      → financial-analysis builds a DCF model
+/ic-memo Project Alpha          → private-equity drafts an IC memo
+/analyze-bond-basis FGBLc1      → lseg runs bond futures basis analysis
+/tear-sheet MSFT                → spglobal generates a company tearsheet
 ```
 
-### 2. @Mention a Domain Agent
+### 3. @Mention an Agent
 
 For open-ended tasks, mention the agent directly:
 
@@ -41,32 +55,6 @@ For open-ended tasks, mention the agent directly:
 @wealth-management prepare a rebalancing plan for a 60/40 portfolio
 @investment-banking who would be interested in acquiring a mid-market SaaS company?
 ```
-
-### 3. Natural Language (auto-delegation)
-
-Just describe what you need — the Build agent will delegate to the right subagent:
-
-```
-Help me prepare for an investment committee meeting on Project Alpha
-```
-
-### Switching Modes
-
-Use **Tab** to switch between Build (full access) and Plan (read-only analysis) as usual.
-
-## Domain Agents
-
-| Agent | Domain | Skills | Commands |
-|-------|--------|--------|----------|
-| `@financial-analysis` | Core valuation & modeling | 9 | 8 |
-| `@investment-banking` | M&A advisory & deal execution | 10 | 9 |
-| `@equity-research` | Sell-side research & ideas | 9 | 9 |
-| `@private-equity` | PE deal lifecycle | 10 | 9 |
-| `@wealth-management` | Client advisory & portfolios | 6 | 6 |
-| `@lseg` | Fixed income, FX & macro (LSEG data) | 8 | 8 |
-| `@spglobal` | S&P Global / Kensho data | 3 | 3 |
-
-Each agent has a focused system prompt and scoped skill permissions — it only sees skills from its domain.
 
 ## Commands Reference
 
@@ -188,9 +176,9 @@ Financial data providers configured as remote MCP servers:
 ```
 financial-services-opencode/
 ├── .opencode/
-│   ├── agents/          # 7 domain subagents
-│   ├── skills/          # 53 skill directories, each with SKILL.md
-│   ├── commands/        # 53 command .md files
+│   ├── agent/           # 7 domain agents (TAB to switch between them)
+│   ├── skill/           # 53 skill directories, each with SKILL.md
+│   ├── command/         # 53 slash commands
 │   └── plugins/         # OpenCode plugins (extensibility)
 ├── docs/
 │   └── connectors.md    # LSEG connector documentation
@@ -203,11 +191,11 @@ financial-services-opencode/
 ## Customization
 
 - **Swap MCP providers** — Edit `opencode.json` to point at your data providers
-- **Add firm context** — Edit agent prompts in `.opencode/agents/` to include your terminology
+- **Add firm context** — Edit agent prompts in `.opencode/agent/` to include your terminology
 - **Bring your templates** — Use `/ppt-template` to teach OpenCode your branded layouts
 - **Adjust workflows** — Modify skill instructions to match your team's analysis style
-- **Create new skills** — Run `/create-skill` or add directories to `.opencode/skills/`
-- **Create new agents** — Add markdown files to `.opencode/agents/` for new domains
+- **Create new skills** — Run `/create-skill` or add directories to `.opencode/skill/`
+- **Create new agents** — Add markdown files to `.opencode/agent/` for new domains
 
 ## Attribution
 

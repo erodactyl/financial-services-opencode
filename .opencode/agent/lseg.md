@@ -1,6 +1,5 @@
 ---
 description: LSEG fixed income, FX, and macro analytics — bond futures basis analysis, bond relative value, FX carry trades, option volatility, swap curve strategy, macro rates monitoring, equity research snapshots, and fixed income portfolio reviews. Use this agent for tasks involving LSEG data tools and quantitative market analytics.
-color: "#E65100"
 permission:
   skill:
     "bond-futures-basis": allow

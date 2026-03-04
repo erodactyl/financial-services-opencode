@@ -1,6 +1,5 @@
 ---
 description: Investment banking deal workflows — buyer lists, CIMs, teasers, merger models, deal tracking, process letters, data packs, pitch decks, and strip profiles. Use this agent for M&A advisory, sell-side processes, and deal execution tasks.
-color: "#0D47A1"
 permission:
   skill:
     "buyer-list": allow

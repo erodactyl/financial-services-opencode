@@ -1,6 +1,5 @@
 ---
 description: S&P Global and Kensho data workflows — company tearsheets, earnings previews, and funding digest reports using S&P Global / Kensho Finance MCP tools. Use this agent for tasks involving S&P Global data products.
-color: "#B71C1C"
 permission:
   skill:
     "tear-sheet": allow
